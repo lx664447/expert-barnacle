@@ -1,0 +1,37 @@
+{"questions":[
+  {
+    "id":"q0001",
+    "type":"single",
+    "stem":"下列哪项是编程语言？",
+    "options":["香蕉","Python","桌子","石头"],
+    "answer":["1"],
+    "analysis":"Python 是一种编程语言。",
+    "keywords":["Python"],
+    "difficulty":"medium",
+    "tags":["编程","入门"],
+    "created_at":"2026-07-02T12:00:00Z"
+  },
+  {
+    "id":"q0002",
+    "type":"multiple",
+    "stem":"请选择静态类型语言（可多选）：",
+    "options":["Python","Java","C","JavaScript"],
+    "answer":["1","2"],
+    "analysis":"Java 和 C 通常是静态类型语言。",
+    "keywords":["静态类型"],
+    "difficulty":"hard",
+    "tags":["语言","类型"],
+    "created_at":"2026-07-02T12:10:00Z"
+  },
+  {
+    "id":"q0003",
+    "type":"truefalse",
+    "stem":"HTML 是编程语言。",
+    "options":["True","False"],
+    "answer":["False"],
+    "analysis":"HTML 是标记语言，不是编程语言。",
+    "difficulty":"easy",
+    "tags":["前端"],
+    "created_at":"2026-07-02T12:20:00Z"
+  }
+]}

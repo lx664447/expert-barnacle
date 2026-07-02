@@ -1,0 +1,16 @@
+name: FlutterApp
+
+# Files to ignore
+build/
+.DS_Store
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+android/.gradle/
+*.iml
+
+# Android generated
+**/android/**/gradlew
